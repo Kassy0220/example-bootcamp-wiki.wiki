@@ -78,7 +78,9 @@ releaseについては、大きい機能をリリースするときの目印と�
 ## はじめにやること
 
 * 「怖話を一通り使って改善点と自分ができることをブログに書く」というタスクを自分で登録し、自分でやる。  
-* 実務週で作業が特に無い時は、こちらのルーチンワークを行う  https://github.com/fjordllc/kowabana/wiki/%E3%83%AB%E3%83%BC%E3%83%81%E3%83%B3%E3%83%AF%E3%83%BC%E3%82%AF  
+
+## 作業週で作業が特に無いとき
+* こちらのルーチンワークを行う  https://github.com/fjordllc/kowabana/wiki/%E3%83%AB%E3%83%BC%E3%83%81%E3%83%B3%E3%83%AF%E3%83%BC%E3%82%AF  
 * Twitterのアカウントなどはこちら  
 https://github.com/fjordllc/kowabana/wiki/%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E4%B8%80%E8%A6%A7
 
