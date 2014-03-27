@@ -75,6 +75,29 @@ releaseについては、大きい機能をリリースするときの目印と�
 
 * 見た目のバグを報告するときは、内容が伝わるように[gyazo](https://gyazo.com/ja)などを使ってキャプチャを取って、Storyのdescriptionに入れます。
 
+
+## パネルについて
+初期状態でStoryはDone, In Progress, Backlog, Chilly Binの４つに分かれていると思います。
+これらをパネルと呼びます。  
+![パネル](http://i.gyazo.com/f3f371e121f80fd40487eb7f8dcf36ea.png)  
+パネルには以下のように、Storyを入れておきます。
+* Chilly Bin : いつ取り掛かるのか決まっていないStory。
+* Backlog : 予定は立っているが、今取り掛からなくても良いStory。  
+表示されている日付は、取り掛かる日付。(厳密にはイテレーションの開始日)
+* In Progress : 今やるべきStory
+* Done : 「Accept」（承認）されたStory
+
+#### Storyの流れ
+1. Add StoryからStoryを作成すると、まずはChilly Binに入ります。
+1. いつ、Storyをstartさせるか決まったら、StoryをBacklogかIn Progressにドラッグします。  
+BacklogのStoryは日付が過ぎれば勝手にIn Progressに移動します。
+1. In Progressの中でまだstartされていないStoryを開始しましょう。
+1. Storyの作業が完了したら、finishとdeliverを押します。
+1. 他の人がacceptを押すと、StoryがDoneに移動します。
+
+下にFulcrumのクローン元であるPivotalTrackerの解説があります。アジャイル開発の用語を知らないと読みづらいかも。  
+[Fulcrumのクローン元のPivotalTrackerの解説](http://agile.esm.co.jp/pivotaltracker/help/gettingstarted_ja)
+
 ## はじめにやること
 
 * 「怖話を一通り使って改善点と自分ができることをブログに書く」というタスクを自分で登録し、自分でやる。  
