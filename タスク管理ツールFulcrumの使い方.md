@@ -1,4 +1,4 @@
-<em style="color:red">現在Fulcrumは使われていません。HuBoardを使ってください。</em>
+<em>現在Fulcrumは使われていません。[HuBoard](https://github.com/fjordllc/interns/wiki/HuBoard%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)を使ってください。</em>
 
 ## 概要
 
