@@ -1,3 +1,5 @@
+<em style="color:red">現在Fulcrumは使われていません。HuBoardを使ってください。</em>
+
 ## 概要
 
 タスク管理ツールです。  
