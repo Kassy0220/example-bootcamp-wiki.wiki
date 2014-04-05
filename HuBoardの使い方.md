@@ -37,4 +37,6 @@ HuBoardのタスクは下記の４つに分類できます。（Github Issue上�
   <dd>終わった</dd>
 </dl>
 
+![huboard-category](https://lh5.googleusercontent.com/-3jy-GZ2nqu8/Uz_iHdg6dEI/AAAAAAAAOTY/hlAeRwt61AQ/w987-h869-no/Screen+Shot+2014-04-05+at+19.55.49-2.png)
+
 HuBoardの画面上で一番左にある__Backlog__に入れられたものが右に移っていくイメージです。みんなが何をやってるのか、どの状態にあるのかがわかりやすいですね。
