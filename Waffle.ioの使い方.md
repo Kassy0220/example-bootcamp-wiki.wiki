@@ -35,6 +35,6 @@ Waffle.ioのタスクは下記の４つに分類できます。（Github Issue�
   <dd>終わった</dd>
 </dl>
 
-![waffleio-category](https://i.gyazo.com/fe27c3e08de42b01cd0ecb465baaa822.png)
+![waffleio-category](https://i.gyazo.com/d751493dff90d01c65328232386df1f5.png)
 
 Waffle.ioの画面上で一番左にある__Backlog__に入れられたものが右に移っていくイメージです。みんなが何をやってるのか、どの状態にあるのかがわかりやすいですね。
