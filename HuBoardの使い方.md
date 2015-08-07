@@ -1,5 +1,7 @@
 ## 概要
 
+注意：HuBoardはもう使われていません！Waffle.ioに移行しました。[こちら](https://github.com/fjordllc/interns/wiki/Waffle.io%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)を御覧ください！
+
 [HuBoard](https://huboard.com)はタスク管理ツールです。Githubに標準で付いているタスク管理ツール[Github Issues](https://github.com/fjordllc/kowabana/issues)を[カンバン方式](http://ja.wikipedia.org/wiki/%E3%81%8B%E3%82%93%E3%81%B0%E3%82%93_(%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%96%8B%E7%99%BA))で表示するツールです。
 
 ![huboard](http://i.gyazo.com/8333d40765ab5b865cef24de70772b9d.png)
