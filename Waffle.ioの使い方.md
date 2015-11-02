@@ -9,6 +9,7 @@
 ![how-to-login](https://i.gyazo.com/a46a7db4f5e0ac62a9cbde999460d32c.png)
 
 ログインしたら[Kowabanaプロジェクトのタスク一覧](https://waffle.io/fjordllc/kowabana)にアクセスしましょう。
+<br>
 ※GitHubから届くメールのURLをクリックし、FJORDからの招待を受けたのちにアクセスする
 
 ## タスクを作成する
