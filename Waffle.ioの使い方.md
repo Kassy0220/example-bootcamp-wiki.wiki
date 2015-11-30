@@ -40,3 +40,11 @@ Waffle.ioのタスクは下記の４つに分類できます。（Github Issue�
 ![waffleio-category](https://i.gyazo.com/d751493dff90d01c65328232386df1f5.png)
 
 Waffle.ioの画面上で一番左にある__Backlog__に入れられたものが右に移っていくイメージです。みんなが何をやってるのか、どの状態にあるのかがわかりやすいですね。
+
+## IssueとPRをくっつける
+Wraffuleでは普通にPRを送るとIssueとPRが別々で管理されてしまいます。
+
+見た目的にすっきりさせるために、IssueとPRを引っ付けてみましょう
+
+waffleでIssueとPRをくっつける(http://docs.komagata.org/5298)
+[![https://gyazo.com/913c35d297a94c994f37b5619841895e](https://i.gyazo.com/913c35d297a94c994f37b5619841895e.png)](https://gyazo.com/913c35d297a94c994f37b5619841895e)
