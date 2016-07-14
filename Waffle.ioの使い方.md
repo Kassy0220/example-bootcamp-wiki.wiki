@@ -56,4 +56,5 @@ Waffleでは普通にPRを送るとIssueとPRが別々で管理されてしま�
 Readyの中の一番上のものをやる。担当が既に決まっていたらIssue上で話し合って誰がやるか決める。
 
 Backlogのものはやるかどうか決まってないのでReadyに入っているものだけをやる。ReadyにすべきIssueが見逃されていたら @machida か @komagata に確認する。（やることが決まったら2人のどちらかがReadyに移します）
-ユーザーからのメールで発覚したバグについては自分でReadyに移す．
+ユーザーからのメールで発覚したバグについては自分でReadyに移す．  
+ReadyにできるIssueがない場合は@machida か @komagataに相談する。
