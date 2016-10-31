@@ -59,5 +59,5 @@ Backlogのものはやるかどうか決まってないのでReadyに入って�
 ユーザーからのメールで発覚したバグについては自分でReadyに移す．  
 ReadyにできるIssueがない場合は@machida か @komagataに相談する。
 
-## Issue cardはいつDoneに移動する
+## Issue cardをDoneに移動する
 デザインやシステムに修正や追加が必要な作業の場合、本番環境にアップされ、動作確認がされてからIssue cardをDoneへ移動する。
