@@ -58,3 +58,6 @@ Readyの中の一番上のものをやる。担当が既に決まっていたら
 Backlogのものはやるかどうか決まってないのでReadyに入っているものだけをやる。ReadyにすべきIssueが見逃されていたら @machida か @komagata に確認する。（やることが決まったら2人のどちらかがReadyに移します）
 ユーザーからのメールで発覚したバグについては自分でReadyに移す．  
 ReadyにできるIssueがない場合は@machida か @komagataに相談する。
+
+## Issue cardはいつDoneに移動する
+デザインやシステムに修正や追加が必要な作業の場合、本番環境にアップされ、動作確認がされてからIssue cardをDoneへ移動する。
