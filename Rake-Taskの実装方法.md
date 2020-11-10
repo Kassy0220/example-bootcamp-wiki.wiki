@@ -1,4 +1,4 @@
-ｂｏｏｔｃａｍｐではrake taskはcloudbuildで実行するようにしているので下記の名前のrake taskを実装してください。デプロイした後で管理者（@komagata)が実行します。
+bootcampではrake taskはcloudbuildで実行するようにしているので下記の名前のrake taskを実装してください。デプロイした後で管理者（@komagata)が実行します。
 
 `bootcamp:oneshot:cloudbuild`
 
