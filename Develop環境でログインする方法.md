@@ -26,3 +26,12 @@ ID を指定してログインすることは通常ありません。
 | --- | --- |
 | komagata | admin |
 | machida | admin |
+
+## ログインフォームからログインする場合
+
+下記のいずれかのアカウントでログイン
+
+```
+インターン名 : komagata/machida/tanaka/mineo/yameo
+パスワード : testtest
+```
