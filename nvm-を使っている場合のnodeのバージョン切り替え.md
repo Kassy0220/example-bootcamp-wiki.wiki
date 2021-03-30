@@ -1,5 +1,3 @@
-# nvm を使っている場合
-
 ## .zshrc に追記
 
 このプロジェクトのトップディレクトリに `.nvmrc` というファイルが含まれています。このファイルには、このプロジェクトで使う Node.js のバージョンが書かてています（[.nvmrc](https://github.com/fjordllc/bootcamp/blob/master/.nvmrc)）。
