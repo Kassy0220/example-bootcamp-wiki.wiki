@@ -1,9 +1,21 @@
-この方法は、
+## nvm を使っている場合
 
-- nodebrew を使って node のバージョンの切り替えを行っている
-- シェルに zsh を使っている
+### .zshrc に追記
 
-の場合にだけ使えます。
+このプロジェクトのトップディレクトリに `.nvmrc` というファイルが含まれています。このファイルには、このプロジェクトで使う Node.js のバージョンが書かてています（[.nvmrc](https://github.com/fjordllc/bootcamp/blob/master/.nvmrc)）。
+
+https://github.com/nvm-sh/nvm#zsh
+こちらのコードを .zshrc に追記します。
+
+### .zshrc に追記しない場合
+
+以下のコマンドを打つと `.nvmrc` が指定するバージョンの Node.js を使うようになります。
+
+```bash
+$ nvm use
+```
+
+## nodebrew を使っている場合
 
 ### .zshrc に追記
 
