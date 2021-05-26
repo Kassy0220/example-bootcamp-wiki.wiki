@@ -1,3 +1,5 @@
+**このライブラリは外しました。現在は使えません。**
+
 [Xray-rails](https://github.com/brentd/xray-rails) という Gem を使っています。Develop 環境で 3 つのキー `cmd` 、 `shift` 、 `x` を同時に押すと、
 
 ![3つのキー `cmd` 、 `shift` 、 `x` を同時に押すと](https://i.gyazo.com/da31297bfbfa3a921ee9e0cead991b62.png)
