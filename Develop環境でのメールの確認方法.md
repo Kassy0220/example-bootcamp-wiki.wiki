@@ -7,12 +7,18 @@ Production環境では実際のメールを送信しますが、Develop環境で
 
 ## 手順例（パスワード再発行の場合）
 
-1. ログイン画面にて、「パスワードを忘れた」リンクからメールアドレス（例：``kimura@fjord.jp``）を入力してメールを飛ばす。
+### 手順 1
+
+ログイン画面にて、「パスワードを忘れた」リンクからメールアドレス（例：``kimura@fjord.jp``）を入力してメールを飛ばす。
 ![image](https://user-images.githubusercontent.com/50036730/120415636-d7ebd600-c396-11eb-8852-96d59448f239.png)
 
-2. ルートURLに``/letter_opener``を付けたページにて、飛ばしたメールが閲覧可能（複数件可能）です。送受信の情報や文面が確認できます。
+### 手順 2
+
+ルートURLに``/letter_opener``を付けたページにて、飛ばしたメールが閲覧可能（複数件可能）です。送受信の情報や文面が確認できます。
 ![image](https://user-images.githubusercontent.com/50036730/120415650-de7a4d80-c396-11eb-808e-2f0200b0d64f.png)
 ![image](https://user-images.githubusercontent.com/50036730/120415657-e20dd480-c396-11eb-84f7-964875eb1812.png)
 
-3. リンクなどの機能確認ができます。パスワード変更の場合、「パスワード再設定」のリンクが正常に働いていることも確認できます。
+### 手順 3
+
+リンクなどの機能確認ができます。パスワード変更の場合、「パスワード再設定」のリンクが正常に働いていることも確認できます。
 ![image](https://user-images.githubusercontent.com/50036730/120415665-e639f200-c396-11eb-9c7f-dbafdb805545.png)
