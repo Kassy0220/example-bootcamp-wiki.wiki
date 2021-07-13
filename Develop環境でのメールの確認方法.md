@@ -5,7 +5,8 @@ Production環境では実際のメールを送信しますが、Develop環境で
 新たにインストールや設定の必要はありませんが、簡単なgemの紹介記事を読むと、より理解が進むかもしれません。
 - [【Rails】開発環境で送信したメールを確認する \- Qiita](https://qiita.com/d0ne1s/items/48196c78e23d78a7fe9a)
 
-### 手順例（パスワード再発行の場合）
+## 手順例（パスワード再発行の場合）
+
 1. ログイン画面にて、「パスワードを忘れた」リンクからメールアドレス（例：``kimura@fjord.jp``）を入力してメールを飛ばす。
 ![image](https://user-images.githubusercontent.com/50036730/120415636-d7ebd600-c396-11eb-8852-96d59448f239.png)
 
