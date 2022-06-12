@@ -19,18 +19,18 @@ bootcampでのSFCs(Single File Components)のマウント方法は、最初は�
 
 ```html
 <!-- HTMLテンプレート --!>
-<div id="js-hello" data-name="Fjord Boot Camp" />
+<div id="js-hello" data-id="1234" />
 ```
 
 ```vue
 // hello.vue - マウントされるComponent
 <template>
-  <div>Hello {{ name }}</div>
+  <div>Hello {{ id }}</div>
 </template>
 <script>
 export default {
   props: {
-    name: { type: String, required: true }
+    id: { type: Number, required: true }
   }
 }
 </script>
@@ -46,12 +46,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const hello = document.querySelector(selector)
   if (hello) {
     // Componentに渡したいpropはdata attributeから渡していた
-    const name = Number(bookmark.getAttribute('data-name')) // 型の変換はこのファイルでやっていた
+    const name = Number(bookmark.getAttribute('data-id')) // 型の変換はこのファイルでやっていた
     new Vue({
       render: (h) =>
         h(Hello, {
           props: {
-            name: name
+            id: id
           }
         })
     }).$mount(selector)
@@ -64,8 +64,10 @@ document.addEventListener('DOMContentLoaded', () => {
 ```js
 // application.js
 imoprt VueMounter from 'VueMounter.js'
+imoprt Hello from 'hello.vue'
 
 const vueMounter = new VueMounter()
+vueMounter.addComponent(Hello)
 vueMounter.mount()
 ```
 
@@ -76,7 +78,7 @@ propsを渡したい場合はdata-vue-**name**のようにprop名を`data-vue-`�
 例：`current-user-id` -> `currentUserId`
 
 ```html
-<div data-vue="hello" data-vue-name="Fjord Boot Camp" />
+<div data-vue="Hello" data-vue-name="Fjord Boot Camp" />
 ```
 
 （vueコンポーネントの方は変化無し）
@@ -91,6 +93,7 @@ propsにString型以外を渡したい場合はattribute名の最後に`:型名`
 
 ```vue
 export default {
+  name: "Hello", // nameは必須
   props: {
     userId: { type: Number }
   }
