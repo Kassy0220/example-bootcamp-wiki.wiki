@@ -61,8 +61,23 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ## 新マウント方法
 
+```vue
+// hello.vue - マウントされるComponent
+<template>
+  <div>Hello {{ id }}</div>
+</template>
+<script>
+export default {
+  name: 'Hello', // nameを追加
+  props: {
+    id: { type: Number, required: true }
+  }
+}
+</script>
+```
+
 ```js
-// application.js
+// application.js - マウントするコード
 imoprt VueMounter from 'VueMounter.js'
 imoprt Hello from 'hello.vue'
 
@@ -80,8 +95,6 @@ propsを渡したい場合はdata-vue-**name**のようにprop名を`data-vue-`�
 ```html
 <div data-vue="Hello" data-vue-name="Fjord Boot Camp" />
 ```
-
-（vueコンポーネントの方は変化無し）
 
 ## 型指定
 
