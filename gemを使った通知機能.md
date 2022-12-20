@@ -1,5 +1,7 @@
 ## 概要
 
+（注意：　以前は独自の通知実装をしていました。古い実装方法については[通知機能 · fjordllc/bootcamp Wiki](https://github.com/fjordllc/bootcamp/wiki/%E9%80%9A%E7%9F%A5%E6%A9%9F%E8%83%BD)を参照してください。）
+
 FBCには通知が下記の3種類ある。
 
 - サイト内通知（画面右上のベル）
