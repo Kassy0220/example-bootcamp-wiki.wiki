@@ -3,6 +3,10 @@
 [any_login](https://github.com/igorkasyanchuk/any_login) という gem を使っています。<br>
 any_login の UI からユーザーを選択し、ログインをすることができます。
 
+または、下記のファイルにコメントでパスワードが書いてあります。
+
+https://github.com/fjordllc/bootcamp/blob/main/db/fixtures/users.yml
+
 ### any_login の UI
 
 画面の左下に以下のような UI が表示されています。
