@@ -168,7 +168,7 @@ $ bin/rails s
 下記手順で外部からアクセスと確認が可能です
 
 1. `ngrok http [ポート番号]`で  ngrok を起動 
-2. deveropment.rb でドメインのアクセス設定を更新
+2. config/environments/development.rb でドメインのアクセス設定を更新
 3. `bin/rails s` を実行
 4. ブラウザからアクセス 
 
