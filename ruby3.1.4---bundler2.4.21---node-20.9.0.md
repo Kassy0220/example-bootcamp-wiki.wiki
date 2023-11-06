@@ -3,7 +3,7 @@ mainをruby3.1.4 + bundler2.4.21 + node 20.9.0にしました。
 
 ## ruby
 
-ruby3.1.4に変えたので3.1.4をインストールしてください。（rbenvなどで）
+rbenvなどで3.1.4をインストールしてください。（rbenvなどで）
 
 apple siliconの場合はlibyaml, readlineをhomebrewでインストールする必要があります。
 
@@ -13,13 +13,13 @@ $ brew install libyaml readline
 
 ## bundler
 
-bundlerもアップデートしてください。
+bundlerを2.4.21にアップグレードしてください。
 
 ```sh
 $ gem install bundler -v 2.4.21
 ```
 
-古いgemが残って問題になる場合があるので、gemが入ってる場所(デフォルトでは)`vendor/bundle`を削除して`bundle install`しなおしたほうがいいかもです。
+古いgemが残って問題になる場合があるので、gemが入ってる場所（デフォルトでは`vendor/bundle`）を削除して`bundle install`しなおしたほうがいいかもです。
 
 ```sh
 $ rm -rf vendor/bundle
