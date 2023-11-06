@@ -3,7 +3,7 @@ mainをruby3.1.4 + bundler2.4.21 + node 20.9.0にしました。
 
 ## ruby
 
-rbenvなどで3.1.4をインストールしてください。（rbenvなどで）
+rbenvなどで3.1.4をインストールしてください。
 
 apple siliconの場合はlibyaml, readlineをhomebrewでインストールする必要があります。
 
