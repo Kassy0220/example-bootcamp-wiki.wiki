@@ -16,6 +16,8 @@ bootcampでは一部の内容をDiscordのFBCのサーバーに通知してい�
 
 （この辺り整理したい…）
 
+## 確認方法
+
 ### Development環境での確認
 
 development環境で通知を確かめるには自分でDiscordサーバーを作って、そちらのwebhook URLを環境変数に設定してください。（環境変数の設定には[direnv](https://direnv.net/)などが便利です）
