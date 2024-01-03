@@ -2,6 +2,8 @@
 
 bootcampでは一部の内容をDiscordのFBCのサーバーに通知しています。（新しいユーザーが入会したなど）
 
+[discordrb](https://github.com/shardlab/discordrb) gemを使っています。
+
 ## Webhook
 
 通知にはDiscordのWebhook APIを使っています。Webhook URLはそれぞれ下記の環境変数に設定されている想定で作られています。
