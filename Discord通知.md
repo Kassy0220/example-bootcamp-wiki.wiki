@@ -24,6 +24,6 @@ development環境で通知を確かめるには自分でDiscordサーバーを�
 
 staging環境ではこれらの環境変数が設定されています。特にstaging環境ではfbcのstaging用のDiscordサーバーが存在し、そちらに通知されるようになっているのでstaging環境での通知の確認が必要になった場合は @komagata まで連絡ください。staging用のDiscordサーバーに招待します。
 
+### Production環境での確認
 
-
-production環境や
+production環境では本番のDiscordサーバーに通知されるのでそれぞれ確認してください。
